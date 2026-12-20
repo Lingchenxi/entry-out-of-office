@@ -17,3 +17,5 @@ writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
 // Second revision this session: punchline order rechecked, unchanged.
 // Submission pass 2026-12-20 08:21 PST: verified free, not yet submitted, strongest line kept.
 // Second revision 2026-12-20: one-line output rechecked, ready for formal submission.
+// Third revision 2026-12-20 morning: Monday and definition of urgent kept.
+// Fourth revision: final wording confirmed, no change to the line itself.
