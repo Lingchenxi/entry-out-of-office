@@ -9,7 +9,7 @@
 // The line reads like a real auto-reply gone honest.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "I am out of office until Monday; for urgent matters, please lower your definition of urgent.";
+  "Out of office until Monday: my inbox is being guarded by a houseplant with stricter boundaries than me.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
 // Revision pass: Monday, urgent, definition kept in order.
@@ -19,3 +19,5 @@ writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
 // Second revision 2026-12-20: one-line output rechecked, ready for formal submission.
 // Third revision 2026-12-20 morning: Monday and definition of urgent kept.
 // Fourth revision: final wording confirmed, no change to the line itself.
+// Rewrite 2026-12-20 14:21 PST: original line was excluded as duplicate text; sixteen candidates, houseplant-guard line chosen.
+// Second revision same session: length and one-line output rechecked.
